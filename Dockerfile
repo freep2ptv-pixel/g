@@ -1,0 +1,13 @@
+
+FROM datarhei/restreamer:latest
+
+ENV CORE_CONFIGFILE=/core/config/config.json
+ENV CORE_DB_DIR=/core/config
+ENV CORE_ROUTER_UI_PATH=/core/ui
+ENV CORE_STORAGE_DISK_DIR=/core/data
+
+EXPOSE 8080
+EXPOSE 8181
+EXPOSE 1935
+EXPOSE 1936
+EXPOSE 6000/udp
